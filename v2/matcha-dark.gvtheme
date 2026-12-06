@@ -1,0 +1,15 @@
+# Ported from v1/Matcha.xaml
+schema = 1
+name = "Matcha (Dark)"
+author = "Alfagun74"
+description = "A soft matcha color theme, pairing fresh green with subtle neutrals."
+mode = "dark"
+
+[colors]
+background = "#2a3c2c"
+surface = "#4c5e3b"
+text = "#f1ebe1"
+muted = "#b9baae"
+accent = "#74a12e"
+border = "#90b77b"
+onAccent = "#f1ebe1"

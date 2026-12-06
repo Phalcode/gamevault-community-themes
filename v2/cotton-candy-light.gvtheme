@@ -1,0 +1,15 @@
+# Ported from v1/Cotton Candy (Light).xaml
+schema = 1
+name = "Cotton Candy (Light)"
+author = "Sixdd6"
+description = "A vibrant theme in blue and red."
+mode = "light"
+
+[colors]
+background = "#f2e3dc"
+surface = "#bfc4de"
+text = "#9b594c"
+muted = "#b38074"
+accent = "#7f849e"
+border = "#6f4849"
+onAccent = "#9b594c"

@@ -1,0 +1,15 @@
+# Ported from v1/Material (Blue).xaml
+schema = 1
+name = "GameVault Material (Blue)"
+author = "Toylerrr"
+description = "Just a material blue theme"
+mode = "dark"
+
+[colors]
+background = "#212121"
+surface = "#303030"
+text = "#ffffff"
+muted = "#c1c1c1"
+accent = "#2196f3"
+border = "#1565c0"
+onAccent = "#ffffff"

@@ -1,0 +1,15 @@
+# Ported from v1/Mocha (Dark).xaml
+schema = 1
+name = "Mocha (Dark)"
+author = "Sixdd6"
+description = "A dark and chocolatey theme."
+mode = "dark"
+
+[colors]
+background = "#392809"
+surface = "#392809"
+text = "#ffffff"
+muted = "#c8c3ba"
+accent = "#ae9e81"
+border = "#e4d1af"
+onAccent = "#ffffff"

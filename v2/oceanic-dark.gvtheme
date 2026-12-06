@@ -1,0 +1,15 @@
+# Ported from v1/Oceanic (Dark).xaml
+schema = 1
+name = "Oceanic (Dark)"
+author = "Sixdd6"
+description = "A darker kind of blue."
+mode = "dark"
+
+[colors]
+background = "#003262"
+surface = "#00458a"
+text = "#ffffff"
+muted = "#b8c6d3"
+accent = "#1e90ff"
+border = "#1e90ff"
+onAccent = "#ffffff"

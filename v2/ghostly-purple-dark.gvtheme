@@ -1,0 +1,15 @@
+# Ported from v1/Ghostly Purple (Dark).xaml
+schema = 1
+name = "Ghostly Purple (Dark)"
+author = "OniDeity"
+description = "A ghostly dark purple theme"
+mode = "dark"
+
+[colors]
+background = "#323046"
+surface = "#464261"
+text = "#ffffff"
+muted = "#c6c5cb"
+accent = "#5a557c"
+border = "#716798"
+onAccent = "#ffffff"

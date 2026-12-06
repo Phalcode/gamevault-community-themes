@@ -1,0 +1,15 @@
+# Ported from v1/Lagoon (Light).xaml
+schema = 1
+name = "Lagoon (Light)"
+author = "Sixdd6"
+description = "A light tropical feel."
+mode = "light"
+
+[colors]
+background = "#00c5e5"
+surface = "#00a5a0"
+text = "#ffffff"
+muted = "#b8eff8"
+accent = "#006560"
+border = "#00a5a0"
+onAccent = "#ffffff"

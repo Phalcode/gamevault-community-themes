@@ -1,0 +1,15 @@
+# Ported from v1/Minty (Light).xaml
+schema = 1
+name = "Minty (Light)"
+author = "Sixdd6"
+description = "A light and minty theme for those who want a little color."
+mode = "light"
+
+[colors]
+background = "#def3e5"
+surface = "#c1debe"
+text = "#000000"
+muted = "#3e4440"
+accent = "#589566"
+border = "#286536"
+onAccent = "#ffffff"

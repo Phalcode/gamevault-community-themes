@@ -1,0 +1,15 @@
+# Ported from v1/Cornflower (Light).xaml
+schema = 1
+name = "Cornflower (Light)"
+author = "Sixdd6"
+description = "A bit of blue."
+mode = "light"
+
+[colors]
+background = "#a4dde8"
+surface = "#7ea8eb"
+text = "#222222"
+muted = "#465659"
+accent = "#3e68ab"
+border = "#7ea8eb"
+onAccent = "#ffffff"
